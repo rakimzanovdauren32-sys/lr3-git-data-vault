@@ -1,0 +1,8 @@
+# Temporary files and editor backups
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+Thumbs.db
+.DS_Store
